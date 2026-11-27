@@ -1,0 +1,4 @@
+# Una sola version del sitio: www y ipv6 redirigen a https://tjtaura.com
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^(www|ipv6)\.tjtaura\.com$ [NC]
+RewriteRule ^(.*)$ https://tjtaura.com/$1 [R=301,L]

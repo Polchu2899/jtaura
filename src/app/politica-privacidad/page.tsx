@@ -4,6 +4,9 @@ export const metadata: Metadata = {
   title: "Aviso Legal, Política de Privacidad y Cookies | José S. Taura",
   description: "Aviso legal, política de privacidad y política de cookies de tjtaura.com · Luxury Investment And Projects Island Territory, S.L.",
   robots: { index: false, follow: false },
+  alternates: {
+    canonical: "https://tjtaura.com/politica-privacidad/",
+  },
 };
 
 export default function PoliticaPrivacidad() {
